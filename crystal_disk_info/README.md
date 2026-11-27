@@ -1,16 +1,16 @@
-# CrystalDiskInfo SMART Monitor (Add-on / App)
+# CrystalDiskInfo SMART Monitor
 
-Локальный сервис сбора SMART-телеметрии NVMe / SATA / USB накопителей (а также базовой информации SD/eMMC) для интеграции **CrystalDiskInfo** в Home Assistant.
+Local S.M.A.R.T. telemetry collector for NVMe, SATA, USB storage bridges, and SD/eMMC media, built for the **CrystalDiskInfo** Home Assistant integration.
 
-## Возможности
+## Features
 
-- Автоматическое определение NVMe (`nvme-cli`), SATA и USB-бриджей (`smartmontools`: `sat`, `sntrealtek`, `sntjmicron`).
-- Определение скорости и ширины линии PCIe (`PCIe Gen xWidth`) из `/sys/class/nvme`.
-- Форматирование счётчиков в стиле CrystalDiskInfo (здоровье, температура, ресурс, хост-чтения/записи, время работы, включения, небезопасные отключения, ошибки носителя).
-- HTTP API на порту `8099` во внутренней сети Supervisor (`/api/disks`, `/api/disks?refresh=1`, `/health`).
+- Automatic detection of NVMe drives (`nvme-cli`), SATA/USB bridges (`smartmontools`: `sat`, `sntrealtek`, `sntjmicron`), and SD/eMMC fallback (`/sys/block/mmcblk*`).
+- Active PCIe generation and lane width inspection (`PCIe Gen xWidth`) from `/sys/class/nvme`.
+- CrystalDiskInfo-compatible health, remaining life, temperature, host read/write totals, power-on hours, power cycles, unsafe shutdowns, media errors, and full S.M.A.R.T. attribute rows.
+- Internal Supervisor network HTTP API on port `8099` (`/api/disks`, `/api/disks?refresh=1`, `/health`) with bounded concurrency and no host port exposure by default.
 
-## Опции
+## Options
 
-- `scan_interval` (по умолчанию `60`): период фонового опроса SMART в секундах (`10..3600`).
-- `warn_temp_c` (по умолчанию `65`): порог температуры для статуса «Тревога».
-- `crit_temp_c` (по умолчанию `75`): критический порог температуры для статуса «Плохо».
+- `scan_interval` (default `60`): background polling interval in seconds (`10..3600`).
+- `warn_temp_c` (default `65`): warning temperature threshold (`°C`).
+- `crit_temp_c` (default `75`): critical temperature threshold (`°C`).
