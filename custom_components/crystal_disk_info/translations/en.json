@@ -1,0 +1,97 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "CrystalDiskInfo SMART Monitor",
+        "description": "Connect to the CrystalDiskInfo SMART Monitor add-on HTTP API",
+        "data": {
+          "addon_url": "Add-on URL",
+          "scan_interval": "Scan interval (seconds)"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigure CrystalDiskInfo",
+        "description": "Update CrystalDiskInfo SMART Monitor add-on connection settings",
+        "data": {
+          "addon_url": "Add-on URL",
+          "scan_interval": "Scan interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the add-on HTTP API (make sure CrystalDiskInfo SMART Monitor is running)"
+    },
+    "abort": {
+      "already_configured": "Integration is already configured",
+      "reconfigure_successful": "Re-configuration was successful"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "CrystalDiskInfo Options",
+        "description": "Configure polling URL and scan interval",
+        "data": {
+          "addon_url": "Add-on URL",
+          "scan_interval": "Scan interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the add-on HTTP API"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "health": {
+        "name": "Health status"
+      },
+      "health_percent": {
+        "name": "Remaining life"
+      },
+      "temperature": {
+        "name": "Temperature"
+      },
+      "host_writes": {
+        "name": "Total host writes"
+      },
+      "host_reads": {
+        "name": "Total host reads"
+      },
+      "power_on_hours": {
+        "name": "Power-on hours"
+      },
+      "power_cycles": {
+        "name": "Power cycles"
+      },
+      "unsafe_shutdowns": {
+        "name": "Unsafe shutdowns"
+      },
+      "media_errors": {
+        "name": "Media errors"
+      },
+      "available_spare": {
+        "name": "Available spare"
+      },
+      "error_log_entries": {
+        "name": "Error log entries"
+      }
+    },
+    "binary_sensor": {
+      "problem": {
+        "name": "SMART problem"
+      }
+    },
+    "button": {
+      "refresh_smart": {
+        "name": "Refresh SMART"
+      }
+    }
+  },
+  "services": {
+    "refresh": {
+      "name": "Refresh SMART telemetry",
+      "description": "Force immediate SMART scan on the add-on and update all disk entities."
+    }
+  }
+}

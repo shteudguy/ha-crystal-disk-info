@@ -1,0 +1,54 @@
+{
+  "entity": {
+    "sensor": {
+      "health": {
+        "default": "mdi:harddisk"
+      },
+      "health_percent": {
+        "default": "mdi:heart-pulse"
+      },
+      "temperature": {
+        "default": "mdi:thermometer"
+      },
+      "host_writes": {
+        "default": "mdi:database-arrow-up"
+      },
+      "host_reads": {
+        "default": "mdi:database-arrow-down"
+      },
+      "power_on_hours": {
+        "default": "mdi:clock-outline"
+      },
+      "power_cycles": {
+        "default": "mdi:power-cycle"
+      },
+      "unsafe_shutdowns": {
+        "default": "mdi:power-plug-off-outline"
+      },
+      "media_errors": {
+        "default": "mdi:alert-circle-outline"
+      },
+      "available_spare": {
+        "default": "mdi:shield-check-outline"
+      },
+      "error_log_entries": {
+        "default": "mdi:file-alert-outline"
+      }
+    },
+    "binary_sensor": {
+      "problem": {
+        "default": "mdi:harddisk-remove"
+      }
+    },
+    "button": {
+      "refresh_smart": {
+        "default": "mdi:refresh"
+      }
+    }
+  },
+  "services": {
+    "refresh": {
+      "service": "mdi:refresh"
+    }
+  }
+}

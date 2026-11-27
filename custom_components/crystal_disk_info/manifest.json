@@ -1,0 +1,13 @@
+{
+  "domain": "crystal_disk_info",
+  "name": "CrystalDiskInfo",
+  "codeowners": ["@shteudguy"],
+  "config_flow": true,
+  "dependencies": ["http"],
+  "documentation": "https://github.com/shteudguy/ha-crystal-disk-info",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/shteudguy/ha-crystal-disk-info/issues",
+  "requirements": [],
+  "version": "1.1.1"
+}

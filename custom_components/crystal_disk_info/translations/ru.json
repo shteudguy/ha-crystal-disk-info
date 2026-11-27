@@ -1,0 +1,97 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "CrystalDiskInfo SMART Monitor",
+        "description": "Подключение к HTTP API аддона CrystalDiskInfo SMART Monitor",
+        "data": {
+          "addon_url": "URL аддона",
+          "scan_interval": "Интервал опроса (сек)"
+        }
+      },
+      "reconfigure": {
+        "title": "Перенастройка CrystalDiskInfo",
+        "description": "Обновление параметров подключения к аддону CrystalDiskInfo SMART Monitor",
+        "data": {
+          "addon_url": "URL аддона",
+          "scan_interval": "Интервал опроса (сек)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Не удалось подключиться к API аддона (убедитесь, что аддон CrystalDiskInfo SMART Monitor запущен)"
+    },
+    "abort": {
+      "already_configured": "Интеграция уже настроена",
+      "reconfigure_successful": "Настройки успешно обновлены"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Параметры CrystalDiskInfo",
+        "description": "Настройка URL аддона и интервала опроса SMART",
+        "data": {
+          "addon_url": "URL аддона",
+          "scan_interval": "Интервал опроса (сек)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Не удалось подключиться к API аддона"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "health": {
+        "name": "Техсостояние"
+      },
+      "health_percent": {
+        "name": "Остаток ресурса"
+      },
+      "temperature": {
+        "name": "Температура"
+      },
+      "host_writes": {
+        "name": "Всего хост-записей"
+      },
+      "host_reads": {
+        "name": "Всего хост-чтений"
+      },
+      "power_on_hours": {
+        "name": "Общее время работы"
+      },
+      "power_cycles": {
+        "name": "Число включений"
+      },
+      "unsafe_shutdowns": {
+        "name": "Небезопасные отключения"
+      },
+      "media_errors": {
+        "name": "Ошибки носителя"
+      },
+      "available_spare": {
+        "name": "Доступный резерв"
+      },
+      "error_log_entries": {
+        "name": "Записей журнала ошибок"
+      }
+    },
+    "binary_sensor": {
+      "problem": {
+        "name": "Проблема S.M.A.R.T."
+      }
+    },
+    "button": {
+      "refresh_smart": {
+        "name": "Обновить S.M.A.R.T."
+      }
+    }
+  },
+  "services": {
+    "refresh": {
+      "name": "Обновить S.M.A.R.T.",
+      "description": "Принудительно опросить накопители и обновить все сенсоры CrystalDiskInfo."
+    }
+  }
+}
